@@ -1,4 +1,4 @@
-## Hi there 👋
+😎Welcome to my github👋
 
 # 💫 About Me:
 As a Third-year B.Tech student, I'm excited to embark on this journey of learnon in the field of technology. With a passion for innovation and problem-solving, I'm eager to dive into coursework and hands-on projects that will deepen my understanding of computer science, engineering principles, and related disciplines. I look forward to collaborating with classmates, engaging in extracurricular activities, and seeking opportunities to apply my skills in real-world settings. As I progress through my studies, I aim to cultivate a strong foundation of knowledge and develop the critical thinking skills necessary to tackle complex challenges in the ever-evolving tech landscape
